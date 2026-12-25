@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leipomoliike K.E. Avikainen – leipomokahvila Kalliossa</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#fdf8f0;--ink:#2e2419;--muted:#6d5d4b;--accent:#b5651d;--dark:#3a2a1c;--line:#ecdfcc;--card:#fff}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",Inter,system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .demo{background:#3a2a1c;color:#fbeedd;text-align:center;font-size:13px;letter-spacing:.08em;padding:8px 12px;font-weight:600}
+  header{position:sticky;top:0;z-index:10;background:rgba(253,248,240,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:16px}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-size:23px;text-decoration:none;color:var(--ink)}
+  .brand span{color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
+  nav a{color:var(--ink);text-decoration:none;font-size:15px}
+  .lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 10px;cursor:pointer;font-size:13px}
+  .lang button.on{background:var(--dark);color:#fff;border-color:var(--dark)}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;text-decoration:none;font-weight:600;font-size:16px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{border:1.5px solid var(--accent);color:var(--accent)}
+  .hero{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;padding:64px 22px 56px;align-items:center}
+  .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:54px;line-height:1.06;margin:12px 0 18px}
+  .lead{font-size:19px;color:var(--muted);max-width:580px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .hero-card{background:linear-gradient(160deg,#f6e6cc,#ecd2ad);border-radius:28px;padding:28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 50px rgba(90,60,20,.12)}
+  .hero-card .big{font-family:Georgia,serif;font-size:32px;line-height:1.18}
+  .hours{background:#fff;border-radius:18px;padding:16px 18px}
+  .hours div{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #ead9c2}
+  .hours div:last-child{border:0}
+  section{padding:56px 22px}
+  .wrap{max-width:1120px;margin:auto}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:38px;margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+  .card h3{margin:10px 0 6px;font-size:20px}
+  .card p{margin:0;color:var(--muted)}
+  .ico{width:44px;height:44px;border-radius:14px;background:#f7ead6;display:grid;place-items:center;font-size:22px}
+  .ask{margin-top:14px;display:inline-block;color:var(--accent);font-weight:600;text-decoration:none}
+  .info{background:var(--dark);color:#fbf1e4}
+  .info h2{color:#fff}
+  .info .sub{color:#dcc9b2}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .box{border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px;background:rgba(255,255,255,.04)}
+  .box dt{color:#dcc9b2;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin-top:14px}
+  .box dd{margin:2px 0 0;font-size:18px}
+  .box a{color:#fff}
+  .maplink{display:inline-block;margin-top:16px;color:#fff;font-weight:600}
+  footer{padding:26px 22px;text-align:center;color:var(--muted);font-size:14px}
+  @media (max-width:900px){.hero,.cols{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}h1{font-size:42px}nav ul li.hide-sm{display:none}}
+  @media (max-width:540px){.grid{grid-template-columns:1fr}h1{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="demo">DEMO PREVIEW — Prepared for Leipomoliike K.E. Avikainen · DEMOESIKATSELU — valmisteltu yritykselle Leipomoliike K.E. Avikainen</div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">Leipomo <span>K.E. Avikainen</span></a>
+    <nav><ul>
+      <li class="hide-sm"><a href="#tuotteet" data-fi="Tuotteet" data-en="Products">Tuotteet</a></li>
+      <li class="hide-sm"><a href="#yhteys" data-fi="Yhteystiedot" data-en="Contact">Yhteystiedot</a></li>
+      <li class="lang"><button class="on" data-lang="fi">FI</button> <button data-lang="en">EN</button></li>
+      <li><a class="btn primary" style="padding:9px 16px" href="tel:+3589719719" data-fi="Soita" data-en="Call">Soita</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="top">
+  <div class="hero">
+    <div>
+      <div class="eyebrow" data-fi="Leipomokahvila · Kallio, Helsinki" data-en="Bakery café · Kallio, Helsinki">Leipomokahvila · Kallio, Helsinki</div>
+      <h1 data-fi="Leivät, pasteijat ja kakut Franzéninkadulla" data-en="Breads, pastries and cakes on Franzéninkatu">Leivät, pasteijat ja kakut Franzéninkadulla</h1>
+      <p class="lead" data-fi="Leipomoliike K.E. Avikainen on Helsingin Kalliossa Franzéninkadulla sijaitseva leipomokahvila. Meiltä saat kaikenlaiset leivonnaiset cocktailpaloista kakkuihin." data-en="Leipomoliike K.E. Avikainen is a bakery café on Franzéninkatu in Kallio, Helsinki. It offers all kinds of baked goods, from cocktail bites to cakes.">Leipomoliike K.E. Avikainen on Helsingin Kalliossa Franzéninkadulla sijaitseva leipomokahvila. Meiltä saat kaikenlaiset leivonnaiset cocktailpaloista kakkuihin.</p>
+      <div class="cta">
+        <a class="btn primary" href="tel:+3589719719" data-fi="Soita 09 719 719" data-en="Call 09 719 719">Soita 09 719 719</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Franz%C3%A9ninkatu+10+Helsinki" data-fi="Reittiohjeet" data-en="Directions">Reittiohjeet</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="big" data-fi="Kun tarvitset kakkuja tai pasteijoita juhliisi, ota yhteyttä." data-en="When you need cakes or pastries for a celebration, get in touch.">Kun tarvitset kakkuja tai pasteijoita juhliisi, ota yhteyttä.</div>
+      <div class="hours">
+        <div><span data-fi="Maanantai–perjantai" data-en="Monday–Friday">Maanantai–perjantai</span><b>09:00–17:00</b></div>
+        <div><span data-fi="Lauantai" data-en="Saturday">Lauantai</span><b data-fi="Suljettu" data-en="Closed">Suljettu</b></div>
+        <div><span data-fi="Sunnuntai" data-en="Sunday">Sunnuntai</span><b data-fi="Suljettu" data-en="Closed">Suljettu</b></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="tuotteet">
+    <div class="wrap">
+      <h2 data-fi="Tuotteet ja tilaukset" data-en="Products and orders">Tuotteet ja tilaukset</h2>
+      <p class="sub" data-fi="Tuotteet on poimittu leipomon omasta kuvauksesta Fonecta-profiilissa. Hintoja ei ole julkaistu." data-en="Products are taken from the bakery's own description on its Fonecta profile. Prices are not published.">Tuotteet on poimittu leipomon omasta kuvauksesta Fonecta-profiilissa. Hintoja ei ole julkaistu.</p>
+      <div class="grid">
+        <div class="card"><div class="ico">🍞</div><h3 data-fi="Leivät" data-en="Breads">Leivät</h3><p data-fi="Leivomme leivät itse." data-en="Breads baked in-house.">Leivomme leivät itse.</p></div>
+        <div class="card"><div class="ico">🥟</div><h3 data-fi="Pasteijat" data-en="Pastries (pasteijat)">Pasteijat</h3><p data-fi="Pasteijat arkeen ja juhliin." data-en="Savoury pastries for everyday and celebrations.">Pasteijat arkeen ja juhliin.</p></div>
+        <div class="card"><div class="ico">🎂</div><h3 data-fi="Kakut" data-en="Cakes">Kakut</h3><p data-fi="Kakut juhliin tilauksesta." data-en="Cakes for celebrations, by order.">Kakut juhliin tilauksesta.</p><a class="ask" href="tel:+3589719719" data-fi="Pyydä tarjous →" data-en="Ask for a quote →">Pyydä tarjous →</a></div>
+        <div class="card"><div class="ico">🧁</div><h3 data-fi="Cocktailpalat" data-en="Cocktail bites">Cocktailpalat</h3><p data-fi="Cocktailpalat ja muut leivonnaiset." data-en="Cocktail bites and other baked goods.">Cocktailpalat ja muut leivonnaiset.</p><a class="ask" href="tel:+3589719719" data-fi="Pyydä tarjous →" data-en="Ask for a quote →">Pyydä tarjous →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="yhteys" class="info">
+    <div class="wrap">
+      <h2 data-fi="Yhteystiedot" data-en="Contact">Yhteystiedot</h2>
+      <p class="sub" data-fi="Kahvila on avoinna arkisin klo 9–17." data-en="The café is open on weekdays from 9 to 17.">Kahvila on avoinna arkisin klo 9–17.</p>
+      <div class="cols">
+        <dl class="box">
+          <dt data-fi="Osoite" data-en="Address">Osoite</dt><dd>Franzéninkatu 10, 00500 Helsinki</dd>
+          <dt data-fi="Puhelin" data-en="Phone">Puhelin</dt><dd><a href="tel:+3589719719">09 719 719</a></dd>
+          <dt>Facebook</dt><dd><a href="https://www.facebook.com/LeipomoAvikainen" target="_blank" rel="noopener">facebook.com/LeipomoAvikainen</a></dd>
+        </dl>
+        <div class="box">
+          <dt style="margin-top:0" data-fi="Aukioloajat" data-en="Opening hours">Aukioloajat</dt>
+          <dd data-fi="Ma–Pe 09:00–17:00 · La–Su suljettu" data-en="Mon–Fri 09:00–17:00 · Sat–Sun closed">Ma–Pe 09:00–17:00 · La–Su suljettu</dd>
+          <a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Franz%C3%A9ninkatu+10+Helsinki" data-fi="Avaa Google Mapsissa →" data-en="Open in Google Maps →">Avaa Google Mapsissa →</a>
+          <div style="margin-top:22px"><a class="btn primary" href="tel:+3589719719" data-fi="Soita ja tilaa" data-en="Call to order">Soita ja tilaa</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer data-fi="Demoesikatselu. Tiedot ovat julkisista lähteistä: Fonecta ja Stadissa.fi. Tämä ei ole Leipomoliike K.E. Avikaisen virallinen verkkosivusto." data-en="Demo preview. Details come from public sources: Fonecta and Stadissa.fi. This is not the official website of Leipomoliike K.E. Avikainen.">Demoesikatselu. Tiedot ovat julkisista lähteistä: Fonecta ja Stadissa.fi. Tämä ei ole Leipomoliike K.E. Avikaisen virallinen verkkosivusto.</footer>
+<script>
+  const buttons=document.querySelectorAll('.lang button');
+  function setLang(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-fi]').forEach(el=>{el.textContent=el.getAttribute('data-'+l)});
+    buttons.forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+</script>
+</body>
+</html>

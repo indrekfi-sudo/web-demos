@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irina Beauty – juuksur Tallinnas, Pinna 21</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#fbf7f4;--ink:#2b2320;--muted:#6f625c;--accent:#9c4f5f;--accent2:#c98b7a;--card:#ffffff;--line:#eadfd8;--dark:#2f2522}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",Inter,system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .demo{background:#2f2522;color:#f7ece6;text-align:center;font-size:13px;letter-spacing:.08em;padding:8px 12px;font-weight:600}
+  header{position:sticky;top:0;z-index:10;background:rgba(251,247,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:16px}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-size:24px;letter-spacing:.02em;text-decoration:none;color:var(--ink)}
+  .brand span{color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
+  nav a{color:var(--ink);text-decoration:none;font-size:15px}
+  .lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 10px;cursor:pointer;font-size:13px}
+  .lang button.on{background:var(--dark);color:#fff;border-color:var(--dark)}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;text-decoration:none;font-weight:600;font-size:16px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{border:1.5px solid var(--accent);color:var(--accent);background:transparent}
+  .hero{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;padding:64px 22px 56px;align-items:center}
+  .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:56px;line-height:1.05;margin:12px 0 18px}
+  .lead{font-size:19px;color:var(--muted);max-width:560px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .hero-card{background:linear-gradient(160deg,#f3e3dc,#e7cfc6);border-radius:28px;padding:28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 50px rgba(80,40,40,.10)}
+  .hero-card .big{font-family:Georgia,serif;font-size:34px;line-height:1.15}
+  .pill{display:inline-block;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;margin:4px 4px 0 0}
+  section{padding:56px 22px}
+  .wrap{max-width:1120px;margin:auto}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:38px;margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+  .card h3{margin:10px 0 6px;font-size:20px}
+  .card p{margin:0;color:var(--muted)}
+  .ico{width:44px;height:44px;border-radius:14px;background:#f6e7e2;display:grid;place-items:center;font-size:22px}
+  .ask{margin-top:14px;display:inline-block;color:var(--accent);font-weight:600;text-decoration:none}
+  .info{background:var(--dark);color:#f8efe9}
+  .info h2{color:#fff}
+  .info .sub{color:#d8c7bf}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .box{border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px;background:rgba(255,255,255,.04)}
+  .box dt{color:#d8c7bf;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin-top:14px}
+  .box dd{margin:2px 0 0;font-size:18px}
+  .box a{color:#fff}
+  .maplink{display:inline-block;margin-top:16px;color:#fff;font-weight:600}
+  footer{padding:26px 22px;text-align:center;color:var(--muted);font-size:14px}
+  @media (max-width:860px){
+    .hero,.cols{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr 1fr}
+    h1{font-size:42px}
+    nav ul li.hide-sm{display:none}
+  }
+  @media (max-width:540px){.grid{grid-template-columns:1fr} h1{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="demo">DEMO PREVIEW — Prepared for Irina Beauty OÜ · DEMO EELVAADE — ette valmistatud ettevõttele Irina Beauty OÜ</div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">Irina <span>Beauty</span></a>
+    <nav>
+      <ul>
+        <li class="hide-sm"><a href="#teenused" data-et="Teenused" data-en="Services">Teenused</a></li>
+        <li class="hide-sm"><a href="#kontakt" data-et="Kontakt" data-en="Contact">Kontakt</a></li>
+        <li class="lang"><button class="on" data-lang="et">ET</button> <button data-lang="en">EN</button></li>
+        <li><a class="btn primary" style="padding:9px 16px" href="tel:+37256233209" data-et="Helista" data-en="Call">Helista</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div>
+      <div class="eyebrow" data-et="Juuksur · Lasnamäe, Tallinn" data-en="Hairdresser · Lasnamäe, Tallinn">Juuksur · Lasnamäe, Tallinn</div>
+      <h1 data-et="Juuksur naistele, meestele ja lastele" data-en="Hairdresser for women, men and children">Juuksur naistele, meestele ja lastele</h1>
+      <p class="lead" data-et="Irina Beauty asub aadressil Pinna 21, Tallinn. Lõikused, juuste värvimine ning kerged igapäevased ja pidulikud soengud." data-en="Irina Beauty is at Pinna 21, Tallinn. Haircuts, colouring, and light everyday and formal hairstyles.">Irina Beauty asub aadressil Pinna 21, Tallinn. Lõikused, juuste värvimine ning kerged igapäevased ja pidulikud soengud.</p>
+      <div class="cta">
+        <a class="btn primary" href="tel:+37256233209" data-et="Helista +372 5623 3209" data-en="Call +372 5623 3209">Helista +372 5623 3209</a>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Pinna+21+Tallinn" target="_blank" rel="noopener" data-et="Juhised kohale" data-en="Directions">Juhised kohale</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="big" data-et="Personaalne lähenemine ja kaunis tulemus." data-en="A personal approach and a beautiful result.">Personaalne lähenemine ja kaunis tulemus.</div>
+      <div>
+        <span class="pill" data-et="Lõikused" data-en="Haircuts">Lõikused</span>
+        <span class="pill" data-et="Värvimine" data-en="Colouring">Värvimine</span>
+        <span class="pill" data-et="Soengud" data-en="Styling">Soengud</span>
+        <span class="pill">Pinna 21</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="teenused">
+    <div class="wrap">
+      <h2 data-et="Teenused" data-en="Services">Teenused</h2>
+      <p class="sub" data-et="Teenused on võetud Irina Beauty avalikust kirjeldusest 16366.ee kataloogis. Hinnad ei ole avalikud." data-en="Services are taken from Irina Beauty's public description in the 16366.ee directory. Prices are not public.">Teenused on võetud Irina Beauty avalikust kirjeldusest 16366.ee kataloogis. Hinnad ei ole avalikud.</p>
+      <div class="grid">
+        <div class="card"><div class="ico">✂️</div><h3 data-et="Lõikused" data-en="Haircuts">Lõikused</h3><p data-et="Lõikused naistele, meestele ja lastele." data-en="Haircuts for women, men and children.">Lõikused naistele, meestele ja lastele.</p><a class="ask" href="tel:+37256233209" data-et="Küsi pakkumist →" data-en="Ask for a quote →">Küsi pakkumist →</a></div>
+        <div class="card"><div class="ico">🎨</div><h3 data-et="Juuste värvimine" data-en="Hair colouring">Juuste värvimine</h3><p data-et="Juuste värvimine." data-en="Hair colouring.">Juuste värvimine.</p><a class="ask" href="tel:+37256233209" data-et="Küsi pakkumist →" data-en="Ask for a quote →">Küsi pakkumist →</a></div>
+        <div class="card"><div class="ico">💐</div><h3 data-et="Soengud" data-en="Hairstyles">Soengud</h3><p data-et="Kerged igapäevasoengud ja pidulikud soengud." data-en="Light everyday styles and formal hairstyles.">Kerged igapäevasoengud ja pidulikud soengud.</p><a class="ask" href="tel:+37256233209" data-et="Küsi pakkumist →" data-en="Ask for a quote →">Küsi pakkumist →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="info">
+    <div class="wrap">
+      <h2 data-et="Kontakt ja asukoht" data-en="Contact and location">Kontakt ja asukoht</h2>
+      <p class="sub" data-et="Broneeri aeg telefoni teel." data-en="Book an appointment by phone.">Broneeri aeg telefoni teel.</p>
+      <div class="cols">
+        <dl class="box">
+          <dt data-et="Aadress" data-en="Address">Aadress</dt><dd>Pinna 21, 13615 Tallinn</dd>
+          <dt data-et="Telefon" data-en="Phone">Telefon</dt><dd><a href="tel:+37256233209">+372 5623 3209</a></dd>
+          <dt data-et="E-post" data-en="Email">E-post</dt><dd><a href="mailto:irinabeauty2018@gmail.com">irinabeauty2018@gmail.com</a></dd>
+          <dt>Facebook</dt><dd><a href="https://www.facebook.com/irina.turkina.528" target="_blank" rel="noopener">facebook.com/irina.turkina.528</a></dd>
+        </dl>
+        <div class="box">
+          <dt style="margin-top:0" data-et="Lahtiolekuajad" data-en="Opening hours">Lahtiolekuajad</dt>
+          <dd data-et="Lahtiolekuajad ei ole avalikus kirjes märgitud. Palun helista ja küsi sobivat aega." data-en="Opening hours are not listed in the public record. Please call to ask for a suitable time.">Lahtiolekuajad ei ole avalikus kirjes märgitud. Palun helista ja küsi sobivat aega.</dd>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Pinna+21+Tallinn" target="_blank" rel="noopener" data-et="Ava Google Mapsis →" data-en="Open in Google Maps →">Ava Google Mapsis →</a>
+          <div style="margin-top:22px"><a class="btn primary" href="tel:+37256233209" data-et="Helista ja broneeri" data-en="Call to book">Helista ja broneeri</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer data-et="Demo-eelvaade. Andmed pärinevad avalikest kirjetest: 16366.ee ja e-Äriregister. See ei ole Irina Beauty ametlik veebileht." data-en="Demo preview. Details come from public records: 16366.ee and the Estonian Business Register. This is not Irina Beauty's official website.">Demo-eelvaade. Andmed pärinevad avalikest kirjetest: 16366.ee ja e-Äriregister. See ei ole Irina Beauty ametlik veebileht.</footer>
+<script>
+  const buttons=document.querySelectorAll('.lang button');
+  function setLang(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-et]').forEach(el=>{el.textContent=el.getAttribute('data-'+l)});
+    buttons.forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+</script>
+</body>
+</html>
